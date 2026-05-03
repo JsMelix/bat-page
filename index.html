@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Metaverse - Poesía Oscura</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0a1a 50%, #0a0a0a 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #e0e0e0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #9b59b6;
+            text-shadow: 0 0 20px rgba(155, 89, 182, 0.5),
+                         0 0 40px rgba(155, 89, 182, 0.3);
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            font-style: italic;
+            letter-spacing: 2px;
+        }
+
+        .poem-card {
+            background: rgba(20, 10, 20, 0.7);
+            border: 1px solid rgba(155, 89, 182, 0.3);
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5),
+                        inset 0 0 60px rgba(155, 89, 182, 0.05);
+            transition: all 0.5s ease;
+            animation: slideUp 1s ease-out;
+        }
+
+        .poem-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.7),
+                        inset 0 0 80px rgba(155, 89, 182, 0.1);
+            border-color: rgba(155, 89, 182, 0.6);
+        }
+
+        .poem-title {
+            font-size: 2rem;
+            color: #bb8fce;
+            margin-bottom: 25px;
+            text-align: center;
+            letter-spacing: 3px;
+            font-weight: normal;
+        }
+
+        .poem-content {
+            font-size: 1.1rem;
+            line-height: 2.2;
+            text-align: center;
+            color: #bdc3c7;
+            white-space: pre-line;
+        }
+
+        .bat {
+            position: fixed;
+            font-size: 24px;
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0.6;
+            filter: drop-shadow(0 0 10px rgba(155, 89, 182, 0.5));
+            animation: batFly linear forwards;
+        }
+
+        @keyframes batFly {
+            0% {
+                transform: translateX(-100px) translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateX(calc(100vw + 100px)) translateY(100px) rotate(10deg);
+                opacity: 0;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(155, 89, 182, 0.2);
+            margin-top: 60px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .glow-effect {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(155, 89, 182, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 1;
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.2); opacity: 0.8; }
+        }
+    </style>
+</head>
+<body>
+    <div class="glow-effect" style="top: 10%; left: 10%;"></div>
+    <div class="glow-effect" style="bottom: 20%; right: 10%; animation-delay: 2s;"></div>
+
+    <div class="container">
+        <header>
+            <h1>DARK METAVERSE</h1>
+            <p class="subtitle">Donde las sombras susurran versos eternos</p>
+        </header>
+
+        <article class="poem-card">
+            <h2 class="poem-title">Vuelo Nocturno</h2>
+            <div class="poem-content">
+En la oscuridad del metaverso profundo,
+donde los murciélagos trazan su vuelo,
+sombras danzan en el infinito cielo,
+susurrando secretos de otro mundo.
+
+Alas de noche cortan el vacío,
+en un silencio que grita existencia,
+la poesía nace de la esencia,
+de este reino oscuro y frío.
+
+Cada verso es un eco en la penumbra,
+cada rima, un murciélago que vuela,
+en esta dimensión que nunca duerme,
+la belleza oscura se revela.
+            </div>
+        </article>
+
+        <article class="poem-card" style="animation-delay: 0.3s;">
+            <h2 class="poem-title">Ecos Digitales</h2>
+            <div class="poem-content">
+Bits de tinieblas flotan en el aire,
+código negro teje mi destino,
+en este metaverso cristalino,
+la muerte digital no tiene compare.
+
+Los murciélagos son datos perdidos,
+que vuelan entre servidores muertos,
+buscando en los rincones más desiertos,
+versos jamás por hombre alguno leídos.
+
+La pantalla brilla con luz moribunda,
+mientras las alas baten sin cesar,
+en esta noche eterna y profunda,
+donde lo oscuro vuelve a despertar.
+            </div>
+        </article>
+
+        <article class="poem-card" style="animation-delay: 0.6s;">
+            <h2 class="poem-title">La Cueva Virtual</h2>
+            <div class="poem-content">
+En cavernas de luz neón violácea,
+los quirópteros guardan su tesoro,
+no es oro, ni plata, ni es eloro,
+es la poesía que al alma renace.
+
+Cuelgan invertidos del vacío,
+esperando el momento de volar,
+en este oscuro y digital mar,
+donde el tiempo se vuelve frío.
+
+Sus gritos son versos en código binario,
+su vuelo, estrofas en la oscuridad,
+este metaverso es su santuario,
+esta noche, su eternidad.
+            </div>
+        </article>
+
+        <footer>
+            <p>© 2024 Dark Metaverse | Poesía Oscura Digital</p>
+            <p style="margin-top: 10px; font-style: italic;">"En la oscuridad encontramos la verdadera luz"</p>
+        </footer>
+    </div>
+
+    <script>
+        function createBat() {
+            const bat = document.createElement('div');
+            bat.className = 'bat';
+            bat.innerHTML = '🦇';
+            
+            const startY = Math.random() * window.innerHeight;
+            bat.style.top = startY + 'px';
+            bat.style.left = '-50px';
+            
+            const duration = 8 + Math.random() * 7;
+            bat.style.animationDuration = duration + 's';
+            
+            const size = 16 + Math.random() * 20;
+            bat.style.fontSize = size + 'px';
+            
+            document.body.appendChild(bat);
+            
+            setTimeout(() => {
+                bat.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createBat, 2000);
+
+        for (let i = 0; i < 3; i++) {
+            setTimeout(createBat, i * 1500);
+        }
+    </script>
+</body>
+</html>
